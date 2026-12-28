@@ -1,7 +1,7 @@
 // swift-tools-version:5.9
 import PackageDescription
 
-let versionInfo = "1.3.0"
+let versionInfo = "1.3.1"
 
 let package = Package(
     name: "CubeXKit",
@@ -19,7 +19,7 @@ let package = Package(
         .binaryTarget(
             name: "CubeXKit",
             url: "https://nexus.adforus.com/repository/cubid_iOS/CubeX/\(versionInfo)/CubeXKit-SPM.zip",
-            checksum: "58ab560c946c202247247aaae301dae023b75483e2754047263af7cd80321d19"
+            checksum: "49e552ab3cf7614cc08122f53a6e0ad28c4168f0d10eac031a935fdbc3a6870a"
         ),
         .target(
             name: "CubeXKitResources",
